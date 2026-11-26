@@ -1,0 +1,15 @@
+[
+  {
+    "id": "hq-001",
+    "data": "2026-11-26",
+    "titolo": "00_HQ_Strategia_e_Idee (Sistema Anti-Fuffa & Social Engine)",
+    "fonte": "Antigravity 2.0 Blueprint",
+    "link": "https://docs.google.com/spreadsheets/d/1FqXpwQpG2QQB3K7RzL5lBt9GrcRXrycygsD3Wq_z9cw/edit",
+    "stato": "Approvata",
+    "verdetto_roi": "APPROVATA — Hub centrale a €0/mese (100% Cloud) per filtrare l'hype social, valutare la fattibilità tecnica reale e l'impatto su SyntoDesk/B2B prima di scrivere una sola riga di codice.",
+    "spunto_social": "LinkedIn/IG Hook: Il 90% dei founder perde 10 ore a settimana dietro a 'workflow AI rivoluzionari' visti nei reel che in produzione si rompono dopo 48 ore. Ecco il mio filtro Anti-Fuffa in 2 fasi a €0.",
+    "costo_stimato": "€0/mese (GitHub Pages + Google Sheet + Antigravity)",
+    "note": "Skill attiva: hq-chief-architect-advisor. Input social via Opzione C (link pubblici + allegati screen/video/testo).",
+    "prompt_antigravity": "Attiva la skill hq-chief-architect-advisor. Analizza l'idea '00_HQ_Strategia_e_Idee' dal punto di vista Chief Architect Anti-Fuffa, Social & Trend Analyst e Project Builder. Procedi con [B] Apri scheda progetto in Drive (1wneFc4Dd_k0MUiji0xaIzAP_Yc_Y9lH2) oppure [C] Scrivi il post social con b2b-linkedin-meta-ghostwriter."
+  }
+]

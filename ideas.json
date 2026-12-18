@@ -11,5 +11,70 @@
     "costo_stimato": "€0/mese (GitHub Pages + Google Sheet + Antigravity)",
     "note": "Skill attiva: hq-chief-architect-advisor. Input social via Opzione C (link pubblici + allegati screen/video/testo).",
     "prompt_antigravity": "Attiva la skill hq-chief-architect-advisor. Analizza l'idea '00_HQ_Strategia_e_Idee' dal punto di vista Chief Architect Anti-Fuffa, Social & Trend Analyst e Project Builder. Procedi con [B] Apri scheda progetto in Drive (1wneFc4Dd_k0MUiji0xaIzAP_Yc_Y9lH2) oppure [C] Scrivi il post social con b2b-linkedin-meta-ghostwriter."
+  },
+  {
+    "id": "hq-002",
+    "data": "2026-12-17",
+    "titolo": "Pagine IG Faceless (11 slide @rivoluzione_digital)",
+    "fonte": "Instagram Carosello #adv",
+    "link": "",
+    "stato": "Scartata",
+    "verdetto_roi": "FUFFA SCARTATA — Unità economiche negative (€250-550/mese di tool+Fiverr), 0% proprietà dell'asset, mercato saturo di AI slop. Tenere solo il formato grafico Dark-Tweet e il funnel DM per B2B/SyntoDesk.",
+    "spunto_social": "Il 90% dei founder perde 10 ore/settimana dietro a pagine faceless da reel che non vendono nulla: chi guadagna vende il corso con il post #adv.",
+    "costo_stimato": "€250-550/mese (metodo slide)",
+    "note": "Scartata come business B2C. Riusabile solo il format visivo per B2B.",
+    "prompt_antigravity": "Attiva b2b-linkedin-meta-ghostwriter e scrivi un post contrarian che smonta i costi nascosti delle pagine IG faceless con l'AI."
+  },
+  {
+    "id": "hq-003",
+    "data": "2026-12-17",
+    "titolo": "Piattaforma Networking B2B + SyntoDesk & Referral",
+    "fonte": "10 Startup Italiane 2025 (@saikoo.ai)",
+    "link": "",
+    "stato": "Da valutare",
+    "verdetto_roi": "DA TESTARE MVP — Modello Aggregatore B2B a €0: margini reali solo su Software (SyntoDesk ~80%) e Referral tracciato (15-20%) senza gestione operativa. Evitare modello agenzia tutto-incluso.",
+    "spunto_social": "9 su 10 delle startup italiane da €30M-€161M nel 2025 non hanno inventato un prodotto: hanno costruito un aggregatore di mercati frammentati.",
+    "costo_stimato": "€0/mese (PWA + Sheet/Supabase free)",
+    "note": "Validare modello di margine prima della Fase 2.",
+    "prompt_antigravity": "Attiva project-blueprint-builder per progettare l'MVP a €0 della Piattaforma Networking B2B collegata a SyntoDesk e Referral."
+  },
+  {
+    "id": "hq-004",
+    "data": "2026-12-17",
+    "titolo": "Video-Assembly Upgrade: SFX Earshot + -14 LUFS + Face-Track",
+    "fonte": "Spunti idee e skill (Drive)",
+    "link": "https://video.syntodesk.com",
+    "stato": "Approvata",
+    "verdetto_roi": "APPROVATA — 3 upgrade ad alto ROI per Video-Assembly 2.0: micro-SFX su effetti stile Earshot, normalizzazione -14 LUFS e Face-Track MediaPipe 16:9->9:16. Scartati video-use (ElevenLabs a pagamento) e HyperFrames.",
+    "spunto_social": "Il segreto dei reel che trattengono l'attenzione non è l'effetto AI vistoso: è il sound design invisibile e l'audio normalizzato a -14 LUFS.",
+    "costo_stimato": "€0 (FFmpeg + MediaPipe già in stack)",
+    "note": "Pronto per implementazione in worker/ e remotion-engine/.",
+    "prompt_antigravity": "Attiva project-blueprint-builder su Video-Assembly 2.0 per implementare: 1) loudnorm -14 LUFS in worker/video_preprocess.py, 2) micro-SFX in remotion-engine/, 3) Face-Track MediaPipe 16:9->9:16."
+  },
+  {
+    "id": "hq-005",
+    "data": "2026-12-17",
+    "titolo": "CarPlay Video (APTV) & RoadHub Quick Browser / DAZN",
+    "fonte": "Spunti idee e skill (v1.mp4, v3.mp4)",
+    "link": "",
+    "stato": "Parcheggiata",
+    "verdetto_roi": "APPROVATA su RoadHub (Android Auto: preset DAZN + Quick Bookmarks + Hook Video) | PARCHEGGIATA app iOS CarPlay nativa (rischio blocco App Store Review Apple).",
+    "spunto_social": "Tutti cercano come vedere DAZN e YouTube in auto mentre ricaricano l'EV: su Android Auto RoadHub è già avanti con telemetria reale.",
+    "costo_stimato": "€0",
+    "note": "Replicare il format reel DAZN/YouTube in auto per promuovere RoadHub.",
+    "prompt_antigravity": "Attiva b2b-linkedin-meta-ghostwriter per creare lo script Reel di RoadHub su Android Auto (DAZN/YouTube a auto ferma + telemetria EV) oppure aggiungi Quick Bookmarks a RoadHub."
+  },
+  {
+    "id": "hq-006",
+    "data": "2026-12-17",
+    "titolo": "Gemini Uso del Computer su Mac",
+    "fonte": "Spunti idee e skill (v2.mp4)",
+    "link": "",
+    "stato": "Parcheggiata",
+    "verdetto_roi": "PARCHEGGIATA — Tool operativo gratuito di Google per task ripetitivi su browser Mac (non feature da codificare nei propri SaaS). Verificare disponibilità in Italia.",
+    "spunto_social": "Dareste il vostro Mac in mano a un'AI? Ecco cosa può già fare in autonomia in una finestra separata.",
+    "costo_stimato": "€0 (nativo Gemini)",
+    "note": "Utile per caricamenti ripetitivi in bozza con conferma umana.",
+    "prompt_antigravity": "Attiva b2b-linkedin-meta-ghostwriter per un post su Gemini Computer Use e sicurezza operativa in azienda."
   }
 ]

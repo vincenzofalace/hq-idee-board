@@ -76,5 +76,18 @@
     "costo_stimato": "€0 (nativo Gemini)",
     "note": "Utile per caricamenti ripetitivi in bozza con conferma umana.",
     "prompt_antigravity": "Attiva b2b-linkedin-meta-ghostwriter per un post su Gemini Computer Use e sicurezza operativa in azienda."
+  },
+  {
+    "id": "hq-007",
+    "data": "2026-12-19",
+    "titolo": "Antigravity Token Collector (antigravity-tc)",
+    "fonte": "GitHub (hifzi/antigravity-tc)",
+    "link": "https://github.com/hifzi/antigravity-tc",
+    "stato": "Scartata",
+    "verdetto_roi": "SCARTATA (RISCHIO BAN & SICUREZZA) — Raccoglie token OAuth Google altrui per aggirare le quote via 9Router/Keychain. Viola ToS Google, rischio credential harvesting e inutile per SyntoDesk/B2B.",
+    "spunto_social": "Perché cercare scorciatoie con token AI in prestito mette a rischio il tuo intero account aziendale (e cosa usare invece a norma).",
+    "costo_stimato": "€0 (rischio ban)",
+    "note": "Non installare. Usare Orchestrator nativo (-24% quota).",
+    "prompt_antigravity": "Attiva b2b-linkedin-meta-ghostwriter per scrivere un post sulla sicurezza degli account AI aziendali vs tool non ufficiali."
   }
 ]

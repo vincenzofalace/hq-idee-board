@@ -89,5 +89,57 @@
     "costo_stimato": "€0 (rischio ban)",
     "note": "Non installare. Usare Orchestrator nativo (-24% quota).",
     "prompt_antigravity": "Attiva b2b-linkedin-meta-ghostwriter per scrivere un post sulla sicurezza degli account AI aziendali vs tool non ufficiali."
+  },
+  {
+    "id": "hq-008",
+    "data": "2026-12-22",
+    "titolo": "YC Winter 2027 Fit (#2 Co-pilota PMI & #5 Check-up Pre-Bando)",
+    "fonte": "LinkedIn Startup Geeks (ycombinator.com/rfs)",
+    "link": "https://www.ycombinator.com/rfs",
+    "stato": "Da valutare",
+    "verdetto_roi": "DA TESTARE MVP — Solo 2 su 11 hanno fit reale a €0: #2 Co-pilota operativo PMI dentro SyntoDesk e #5 Check-up Pre-Bando automatico Italia (Lead Magnet/Referral) + angolo #11 proprietà dati/skill.",
+    "spunto_social": "Y Combinator ha pubblicato le 11 richieste per il 2027: tolte 9 da milioni di euro, ne restano 2 che puoi testare in Italia a €0 questo weekend.",
+    "costo_stimato": "€0/mese (Webapp/modulo SyntoDesk + Gemini free)",
+    "note": "Scartate le altre 9 (spazio, robotica, biotech, GPU, PA). Priorità test #5 Lead Magnet o #2 vertical SyntoDesk.",
+    "prompt_antigravity": "Attiva project-blueprint-builder e b2b-landing-cro-pricing per progettare l'MVP a €0 del Check-up Pre-Bando automatico Italia (YC #5) o del Co-pilota PMI SyntoDesk (YC #2)."
+  },
+  {
+    "id": "hq-009",
+    "data": "2026-12-24",
+    "titolo": "Silver Family Office (Dossier Pre-Fattibilità Rimini)",
+    "fonte": "Dossier_Silver_Family_Office_2026-12-23_v1.1.PDF",
+    "link": "",
+    "stato": "Parcheggiata",
+    "verdetto_roi": "PARCHEGGIATA (NO OPERATIVO B2C) — Bisogno reale ma modello labour-intensive (margini crollano se ore > 2,5h/mese), rischio legale GDPR/TUF/SUAP e 16-35k€ per validare. Solo Advisor esterno Bandi/GTM o Tech Partner B2B post-pilota a €0.",
+    "spunto_social": "14,8 milioni di over 65 non fanno una startup scalabile: basta passare da 2,5 a 5 ore/mese per famiglia e il margine crolla dell'80%.",
+    "costo_stimato": "€16-35k pilota (vs €0 solo advisory/referral)",
+    "note": "Dossier molto lucido ma fuori focus SaaS B2B. Non investire capitale né operatività diretta su Rimini.",
+    "prompt_antigravity": "Attiva b2b-linkedin-meta-ghostwriter per scrivere un post contrarian sulla Silver Economy e la trappola dei margini ore-uomo."
+  },
+  {
+    "id": "hq-010",
+    "data": "2026-12-26",
+    "titolo": "Integrazione Selettiva Skill da Drive (Video Pipeline + B2B CRO + Security Upgrade)",
+    "fonte": "Drive: Spunti idee e skill (30 file + WEF 2027)",
+    "link": "https://drive.google.com/drive/folders/1hF8H_tTK8ne_LK6umcA4ur1RUYM6HgGG",
+    "stato": "Approvata",
+    "verdetto_roi": "APPROVATA — Creati 2 moduli mirati (syntodesk-video-pipeline e b2b-landing-cro-pricing) + upgrade security-predeploy-audit (Differential Review + Supply Chain) a €0 e zero token bloat.",
+    "spunto_social": "Il WEF conferma Process Automation #2 in crescita: il vantaggio non è installare 48 tool copia-incolla ma avere 9 skill proprietarie cucite sui tuoi processi.",
+    "costo_stimato": "€0/mese (skill custom ispezionate)",
+    "note": "Integrato in Antigravity e sincronizzato su guida-antigravity-360 (19 skill attive).",
+    "prompt_antigravity": "Attiva syntodesk-video-pipeline su Video-Assembly 2.0 (worker/video_preprocess.py + remotion-engine/) per applicare -14 LUFS, taglio silenzi, MediaPipe 9:16 e micro-SFX royalty-free."
+  },
+  {
+    "id": "hq-011",
+    "data": "2026-12-26",
+    "titolo": "Pack 48 Skill Copia-Incolla & Demo Bait 3D (abtugravity.mp4)",
+    "fonte": "Drive: Spunti idee e skill (caroselli comment-bait + mp4)",
+    "link": "https://drive.google.com/drive/folders/1hF8H_tTK8ne_LK6umcA4ur1RUYM6HgGG",
+    "stato": "Scartata",
+    "verdetto_roi": "FUFFA SCARTATA — 3 caroselli fotocopia da comment-bait (40+ doppioni di skill già attive + rischio script non verificati/token bloat) e video 3D BMW/Puma fuorviante.",
+    "spunto_social": "Basta commentare SKILLS sotto i post da 48 superpoteri AI: 45 sono rumore che ti brucia token e apre rischi di sicurezza.",
+    "costo_stimato": "€0 (alto costo token e sicurezza)",
+    "note": "Estratti solo i 3 gap reali (hq-010) e archiviato il resto nello storico.",
+    "prompt_antigravity": "Attiva b2b-linkedin-meta-ghostwriter per smontare i pack da 48 skill comment-bait usando i dati WEF 2027."
   }
 ]

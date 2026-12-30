@@ -141,5 +141,44 @@
     "costo_stimato": "€0 (alto costo token e sicurezza)",
     "note": "Estratti solo i 3 gap reali (hq-010) e archiviato il resto nello storico.",
     "prompt_antigravity": "Attiva b2b-linkedin-meta-ghostwriter per smontare i pack da 48 skill comment-bait usando i dati WEF 2027."
+  },
+  {
+    "id": "hq-012",
+    "data": "2026-12-30",
+    "titolo": "Dal Vocale al Preventivo (Artigiani & PMI + AI)",
+    "fonte": "Drive: idee per il 2027 (@chiediafrank, Idea 01)",
+    "link": "https://drive.google.com/drive/folders/1hF8H_tTK8ne_LK6umcA4ur1RUYM6HgGG",
+    "stato": "Da valutare",
+    "verdetto_roi": "DA TESTARE MVP — Fit 10/10 con SyntoDesk e YC #2: l'artigiano/PMI manda un vocale WhatsApp con misure/lavori, l'AI incrocia il suo listino (Sheet/PDF) e prepara in 30s la bozza di preventivo PDF pronta per approvazione umana. Testabile a €0 (5 bozze per 30€).",
+    "spunto_social": "Non servono 40 agenti AI: basta 1 flusso vero che trasforma un vocale WhatsApp di un artigiano in un preventivo PDF col suo listino in 30 secondi.",
+    "costo_stimato": "€0/mese (Sheet listino + Gemini free + HTML->PDF)",
+    "note": "Unica idea valida su 5 del carosello 2027. Integrabile come modulo verticale SyntoDesk.",
+    "prompt_antigravity": "Attiva project-blueprint-builder, b2b-landing-cro-pricing e security-predeploy-audit per costruire l'MVP a €0 di 'Dal vocale al preventivo' (input audio -> matching listino Google Sheet/CSV -> bozza PDF con approvazione umana e Kill-Switch su voci fuori listino)."
+  },
+  {
+    "id": "hq-013",
+    "data": "2026-12-30",
+    "titolo": "Upgrade Skill: Security 14-Point Vibe-Coding + Pattern Morning Brief/Kill-Switch",
+    "fonte": "Drive: idee e spunti per siti.mp4 + skill e automazioni.mp4",
+    "link": "https://drive.google.com/drive/folders/1hF8H_tTK8ne_LK6umcA4ur1RUYM6HgGG",
+    "stato": "Approvata",
+    "verdetto_roi": "APPROVATA — Integrati in security-predeploy-audit i 7 attacchi vibe-coding mancanti (IDOR, Price/Qty tampering, Fake payment, Coupon replay, Mass Assignment, Rate Limit OTP, Prompt Injection) e in project-blueprint-builder i pattern Morning Brief + Kill-Switch. Zero nuove skill superflue.",
+    "spunto_social": "Costruire un'app con l'AI richiede 48 ore, bucarla 48 secondi: ecco i 7 buchi che quasi tutti lasciano aperti nel vibe-coding.",
+    "costo_stimato": "€0/mese (upgrade skill esistenti)",
+    "note": "Integrato e sincronizzato su guida-antigravity-360. Spunto UI leggero (forme+ carousel) annotato per web-app-development.",
+    "prompt_antigravity": "Attiva security-predeploy-audit sul progetto corrente per verificare tutti i 14 attacchi vibe-coding prima del deploy."
+  },
+  {
+    "id": "hq-014",
+    "data": "2026-12-30",
+    "titolo": "FreeLLMAPI Proxy + 40 Agenti Bait + 4 Idee Locali Fisiche 2027",
+    "fonte": "Drive: antigravity.mp4 + skill e automazioni.mp4 + idee per il 2027 (02-05)",
+    "link": "https://drive.google.com/drive/folders/1hF8H_tTK8ne_LK6umcA4ur1RUYM6HgGG",
+    "stato": "Scartata",
+    "verdetto_roi": "FUFFA / RISCHIO SCARTATA — FreeLLMAPI richiede API key in app di terze parti, modifica config IDE e ha free-tier a 2 RPM inutilizzabili per agenti; 40 agenti senza controllo è comment-bait; 4 idee fisiche (corsa hotel, seconda mano, pensione piante, officina bici 60€/mattina) fuori focus SaaS B2B.",
+    "spunto_social": "Perché i proxy 'AI gratis illimitata' a 2 richieste/minuto e gli organigrammi da 40 agenti autonomi si rompono al primo giorno in azienda.",
+    "costo_stimato": "€0 (rischio sicurezza/instabilità e basso margine)",
+    "note": "Archiviata. Per risparmiare quota usare Antigravity nativo + Recinto Token + modelli flash.",
+    "prompt_antigravity": "Attiva b2b-linkedin-meta-ghostwriter per smontare il mito dei 40 agenti autonomi e proporre il modello Morning Brief + Kill-Switch."
   }
 ]
